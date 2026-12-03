@@ -16,12 +16,29 @@ TODO:
 - Add demonstration code under `if __name__ == "__main__":`
 """
 
-def main():
-    # TODO: Write demonstration/testing code
-    # If you want to delete all the code here and work just with a blank file go ahead, remember anything under the if __name__=="__main__":
-    # will only run if this module is being run directly. So used this subprocedure to carry out testing if it is going to be an imported file.
-    pass
+import random
+def linear(size, search):
+    llist = []
+    count = 0
+    for i in range(size):
+        num = random.randint(1,1000)
+        llist.append(num)
+    print(llist)
+    for j in range(len(llist)):
+        if llist[j] == search:
+            count = count
+            return  "found at index:", j,"comparisions:", count
+        else:
+            count += 1
+    return "not found"
+
+def binary(size)
 
 
-if __name__ == "__main__":
-    main()
+
+
+
+leng = int(input("enter size of list:")) 
+look = int(input("enter num to look for:"))
+lsort = linear(leng, look)
+print(lsort)
